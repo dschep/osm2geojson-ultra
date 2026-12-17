@@ -5,22 +5,26 @@
       "type": "Feature",
       "id": "way/120852101",
       "properties": {
-        "@id": 120852101,
-        "@type": "way",
-        "@bounds": {
-          "minlat": 31.5902539,
-          "minlon": 34.7033784,
-          "maxlat": 31.6146864,
-          "maxlon": 34.7139463
+        "id": 120852101,
+        "type": "way",
+        "meta": {
+          "bounds": {
+            "minlat": 31.5902539,
+            "minlon": 34.7033784,
+            "maxlat": 31.6146864,
+            "maxlon": 34.7139463
+          }
         },
-        "intermittent": "yes",
-        "name": "נחל יואב",
-        "name:en": "Nahal Yoav",
-        "name:en1": "Yoav Stream",
-        "name:fr": "Nahal Yoav",
-        "name:he": "נחל יואב",
-        "waterway": "stream",
-        "wikidata": "Q12039904"
+        "tags": {
+          "intermittent": "yes",
+          "name": "נחל יואב",
+          "name:en": "Nahal Yoav",
+          "name:en1": "Yoav Stream",
+          "name:fr": "Nahal Yoav",
+          "name:he": "נחל יואב",
+          "waterway": "stream",
+          "wikidata": "Q12039904"
+        }
       },
       "geometry": {
         "type": "LineString",

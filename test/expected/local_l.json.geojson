@@ -5,15 +5,18 @@
       "type": "Feature",
       "id": "link/1",
       "properties": {
-        "@id": 1,
-        "@type": "link",
-        "bicycle": "yes",
-        "foot": "yes",
-        "highway": "path",
-        "mtb:scale": "3",
-        "mtb:scale:imba": "2",
-        "name": "Forest Hill",
-        "surface": "dirt"
+        "id": 1,
+        "type": "link",
+        "meta": {},
+        "tags": {
+          "bicycle": "yes",
+          "foot": "yes",
+          "highway": "path",
+          "mtb:scale": "3",
+          "mtb:scale:imba": "2",
+          "name": "Forest Hill",
+          "surface": "dirt"
+        }
       },
       "geometry": {
         "type": "LineString",
@@ -81,15 +84,18 @@
       "type": "Feature",
       "id": "link/2",
       "properties": {
-        "@id": 2,
-        "@type": "link",
-        "bicycle": "yes",
-        "foot": "yes",
-        "highway": "path",
-        "mtb:scale": "3",
-        "mtb:scale:imba": "2",
-        "name": "Forest Hill",
-        "surface": "dirt"
+        "id": 2,
+        "type": "link",
+        "meta": {},
+        "tags": {
+          "bicycle": "yes",
+          "foot": "yes",
+          "highway": "path",
+          "mtb:scale": "3",
+          "mtb:scale:imba": "2",
+          "name": "Forest Hill",
+          "surface": "dirt"
+        }
       },
       "geometry": {
         "type": "LineString",
@@ -117,15 +123,18 @@
       "type": "Feature",
       "id": "link/3",
       "properties": {
-        "@id": 3,
-        "@type": "link",
-        "bicycle": "yes",
-        "foot": "yes",
-        "highway": "path",
-        "mtb:scale": "3",
-        "mtb:scale:imba": "2",
-        "name": "Forest Hill",
-        "surface": "dirt"
+        "id": 3,
+        "type": "link",
+        "meta": {},
+        "tags": {
+          "bicycle": "yes",
+          "foot": "yes",
+          "highway": "path",
+          "mtb:scale": "3",
+          "mtb:scale:imba": "2",
+          "name": "Forest Hill",
+          "surface": "dirt"
+        }
       },
       "geometry": {
         "type": "LineString",
@@ -241,15 +250,18 @@
       "type": "Feature",
       "id": "link/4",
       "properties": {
-        "@id": 4,
-        "@type": "link",
-        "bicycle": "yes",
-        "foot": "yes",
-        "highway": "path",
-        "mtb:scale": "3",
-        "mtb:scale:imba": "2",
-        "name": "Forest Hill",
-        "surface": "dirt"
+        "id": 4,
+        "type": "link",
+        "meta": {},
+        "tags": {
+          "bicycle": "yes",
+          "foot": "yes",
+          "highway": "path",
+          "mtb:scale": "3",
+          "mtb:scale:imba": "2",
+          "name": "Forest Hill",
+          "surface": "dirt"
+        }
       },
       "geometry": {
         "type": "LineString",
@@ -369,15 +381,18 @@
       "type": "Feature",
       "id": "link/5",
       "properties": {
-        "@id": 5,
-        "@type": "link",
-        "bicycle": "yes",
-        "foot": "yes",
-        "highway": "path",
-        "mtb:scale": "3",
-        "mtb:scale:imba": "2",
-        "name": "Forest Hill",
-        "surface": "dirt"
+        "id": 5,
+        "type": "link",
+        "meta": {},
+        "tags": {
+          "bicycle": "yes",
+          "foot": "yes",
+          "highway": "path",
+          "mtb:scale": "3",
+          "mtb:scale:imba": "2",
+          "name": "Forest Hill",
+          "surface": "dirt"
+        }
       },
       "geometry": {
         "type": "LineString",

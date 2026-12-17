@@ -47,19 +47,12 @@ export abstract class OsmObject {
     return `${this.type}/${this.id}`;
   }
 
-  public getProps(): { [k: string]: string | { [k: string]: string } } {
+  public getProps(): Record<string, string | Record<string, string>> {
     return {
-      "@id": this.id,
-      "@type": this.type,
-      ...Object.fromEntries(
-        Object.entries(this.meta).map(([k, v]) => ["@" + k, v]),
-      ),
-      ...Object.fromEntries(
-        Object.entries(this.tags).map(([k, v]) => [
-          k.startsWith("@") ? "@" + k : k,
-          v,
-        ]),
-      ),
+      id: this.id,
+      type: this.type,
+      meta: this.meta,
+      tags: this.tags,
     };
   }
 

@@ -8,10 +8,13 @@
     37.5491881
   ],
   "properties": {
-    "@id": "4097968",
-    "@type": "relation",
-    "restriction": "no_left_turn",
-    "type": "restriction"
+    "id": "4097968",
+    "type": "relation",
+    "meta": {},
+    "tags": {
+      "restriction": "no_left_turn",
+      "type": "restriction"
+    }
   },
   "geometry": {
     "type": "GeometryCollection",

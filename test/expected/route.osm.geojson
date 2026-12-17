@@ -8,20 +8,23 @@
     32.6209086
   ],
   "properties": {
-    "@id": "10966432",
-    "@type": "relation",
-    "colour": "blue",
-    "description": "הלולאה הדרום מערבית של סינגל יער חוף הכרמל. רכיבה בלולאה נגד כיוון השעון.",
-    "description:he": "הלולאה הדרום מערבית של סינגל יער חוף הכרמל. רכיבה בלולאה נגד כיוון השעון.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/9/93/IHM_סינגל_פוריידיס.jpeg",
-    "name": "Fureidis Singletrack",
-    "name:en": "Fureidis Singletrack",
-    "name:he": "סינגל פוריידיס",
-    "network": "lcn",
-    "operator": "kkl",
-    "route": "mtb",
-    "type": "route",
-    "website": "https://www.kkl.org.il/bike/trips/2907"
+    "id": "10966432",
+    "type": "relation",
+    "meta": {},
+    "tags": {
+      "colour": "blue",
+      "description": "הלולאה הדרום מערבית של סינגל יער חוף הכרמל. רכיבה בלולאה נגד כיוון השעון.",
+      "description:he": "הלולאה הדרום מערבית של סינגל יער חוף הכרמל. רכיבה בלולאה נגד כיוון השעון.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/93/IHM_סינגל_פוריידיס.jpeg",
+      "name": "Fureidis Singletrack",
+      "name:en": "Fureidis Singletrack",
+      "name:he": "סינגל פוריידיס",
+      "network": "lcn",
+      "operator": "kkl",
+      "route": "mtb",
+      "type": "route",
+      "website": "https://www.kkl.org.il/bike/trips/2907"
+    }
   },
   "geometry": {
     "type": "MultiLineString",

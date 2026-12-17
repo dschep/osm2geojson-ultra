@@ -5,11 +5,14 @@
       "type": "Feature",
       "id": "way/76217941",
       "properties": {
-        "@id": "76217941",
-        "@type": "way",
-        "name": "Quarry Pond",
-        "natural": "water",
-        "water": "pond",
+        "id": "76217941",
+        "type": "way",
+        "meta": {},
+        "tags": {
+          "name": "Quarry Pond",
+          "natural": "water",
+          "water": "pond"
+        },
         "@tainted": true
       },
       "geometry": {

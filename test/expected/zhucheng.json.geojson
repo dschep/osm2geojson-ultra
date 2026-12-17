@@ -8,17 +8,20 @@
     36.2834811
   ],
   "properties": {
-    "@id": 3468769,
-    "@type": "relation",
-    "admin_level": "6",
-    "alt_name": "Zhucheng;诸城",
-    "boundary": "administrative",
-    "name": "诸城市 (Zhucheng)",
-    "name:en": "Zhucheng City",
-    "name:zh": "诸城市",
-    "type": "boundary",
-    "wikidata": "Q198184",
-    "wikipedia": "en:Zhucheng"
+    "id": 3468769,
+    "type": "relation",
+    "meta": {},
+    "tags": {
+      "admin_level": "6",
+      "alt_name": "Zhucheng;诸城",
+      "boundary": "administrative",
+      "name": "诸城市 (Zhucheng)",
+      "name:en": "Zhucheng City",
+      "name:zh": "诸城市",
+      "type": "boundary",
+      "wikidata": "Q198184",
+      "wikipedia": "en:Zhucheng"
+    }
   },
   "geometry": {
     "type": "Polygon",

@@ -5,9 +5,12 @@
       "type": "Feature",
       "id": "way/1",
       "properties": {
-        "@id": 1,
-        "@type": "way",
-        "natural": "cliff"
+        "id": 1,
+        "type": "way",
+        "meta": {},
+        "tags": {
+          "natural": "cliff"
+        }
       },
       "geometry": {
         "type": "LineString",

@@ -1,64 +1,67 @@
-export type polygonTags = Record<string, { include?: string[]; exclude?: string[]; ignore?: string[] }>;
+export type polygonTags = Record<
+  string,
+  { include?: string[]; exclude?: string[]; ignore?: string[] }
+>;
 export const defaultPolygonTags = {
-  "building": {
-    "ignore": ["no"]
+  building: {
+    ignore: ["no"],
   },
-  "highway": {
-    "include": ["services", "rest_area", "escape", "elevator"]
+  highway: {
+    include: ["services", "rest_area", "escape", "elevator"],
   },
-  "natural": {
-    "exclude": ["coastline", "cliff", "ridge", "arete", "tree_row"]
+  natural: {
+    exclude: ["coastline", "cliff", "ridge", "arete", "tree_row"],
   },
-  "landuse": {},
-  "waterway": {
-    "include": ["riverbank", "dock", "boatyard", "dam"]
+  landuse: {},
+  waterway: {
+    include: ["riverbank", "dock", "boatyard", "dam"],
   },
-  "amenity": {},
-  "leisure": {},
-  "barrier": {
-    "include": [
+  amenity: {},
+  leisure: {},
+  barrier: {
+    include: [
       "city_wall",
       "ditch",
       "hedge",
       "retaining_wall",
       "wall",
-      "spikes"
-    ]
+      "spikes",
+    ],
   },
-  "railway": {
-    "include": ["station", "turntable", "roundhouse", "platform"]
+  railway: {
+    include: ["station", "turntable", "roundhouse", "platform"],
   },
-  "boundary": {},
-  "man_made": {
-    "exclude": ["cutline", "embankment", "pipeline"]
+  boundary: {},
+  man_made: {
+    exclude: ["cutline", "embankment", "pipeline"],
   },
-  "power": {
-    "include": ["plant", "substation", "generator", "transformer"]
+  power: {
+    include: ["plant", "substation", "generator", "transformer"],
   },
   "piste:type": {
-    "include": ["downhill"]
+    include: ["downhill"],
   },
-  "place": {},
-  "shop": {},
-  "aeroway": {
-    "exclude": ["taxiway"]
+  place: {},
+  shop: {},
+  aeroway: {
+    exclude: ["taxiway"],
   },
-  "tourism": {},
-  "historic": {},
-  "public_transport": {},
-  "office": {},
+  tourism: {},
+  historic: {},
+  public_transport: {},
+  office: {},
   "building:part": {
-    "ignore": ["no"]
+    ignore: ["no"],
   },
-  "military": {},
-  "ruins": {},
+  military: {},
+  ruins: {},
   "area:highway": {},
-  "craft": {},
-  "golf": {},
-  "indoor": {
-    "ignore": ["yes", "no"]
+  craft: {},
+  golf: {},
+  indoor: {
+    ignore: ["yes", "no"],
   },
-  "area": {
-    "exclude": ["no"]
-  }
+  area: {
+    exclude: ["no"],
+  },
 } as polygonTags;

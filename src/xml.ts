@@ -138,7 +138,11 @@ export default function analyzeFeaturesFromXml(
           node.setLatLng(elNode.attributes as unknown as LatLon);
           break;
         case "way":
-          const way = new Way(elNode.attributes.id!, refElements, polygonTagOverrides);
+          const way = new Way(
+            elNode.attributes.id!,
+            refElements,
+            polygonTagOverrides,
+          );
           setTagsFromXML(elNode, way);
           way.addMetas(
             purgeProps(elNode.attributes as { [k: string]: string }, [

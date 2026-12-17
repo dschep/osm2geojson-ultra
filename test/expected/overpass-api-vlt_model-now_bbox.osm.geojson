@@ -5,9 +5,12 @@
       "type": "Feature",
       "id": "vertex/1",
       "properties": {
-        "@id": "1",
-        "@type": "vertex",
-        "id_tag": "node_1100"
+        "id": "1",
+        "type": "vertex",
+        "meta": {},
+        "tags": {
+          "id_tag": "node_1100"
+        }
       },
       "geometry": {
         "type": "Point",
@@ -21,10 +24,13 @@
       "type": "Feature",
       "id": "vertex/2",
       "properties": {
-        "@id": "2",
-        "@type": "vertex",
-        "_local_id": "1",
-        "id_tag": "node_1110"
+        "id": "2",
+        "type": "vertex",
+        "meta": {},
+        "tags": {
+          "_local_id": "1",
+          "id_tag": "node_1110"
+        }
       },
       "geometry": {
         "type": "Point",
@@ -38,9 +44,12 @@
       "type": "Feature",
       "id": "vertex/3",
       "properties": {
-        "@id": "3",
-        "@type": "vertex",
-        "id_tag": "node_20012"
+        "id": "3",
+        "type": "vertex",
+        "meta": {},
+        "tags": {
+          "id_tag": "node_20012"
+        }
       },
       "geometry": {
         "type": "Point",
@@ -54,9 +63,12 @@
       "type": "Feature",
       "id": "link/4",
       "properties": {
-        "@id": "4",
-        "@type": "link",
-        "id_tag": "way_1006"
+        "id": "4",
+        "type": "link",
+        "meta": {},
+        "tags": {
+          "id_tag": "way_1006"
+        }
       },
       "geometry": {
         "type": "LineString",
@@ -84,9 +96,12 @@
       "type": "Feature",
       "id": "link/5",
       "properties": {
-        "@id": "5",
-        "@type": "link",
-        "id_tag": "way_1001"
+        "id": "5",
+        "type": "link",
+        "meta": {},
+        "tags": {
+          "id_tag": "way_1001"
+        }
       },
       "geometry": {
         "type": "LineString",
@@ -106,9 +121,12 @@
       "type": "Feature",
       "id": "link/6",
       "properties": {
-        "@id": "6",
-        "@type": "link",
-        "id_tag": "way_1004"
+        "id": "6",
+        "type": "link",
+        "meta": {},
+        "tags": {
+          "id_tag": "way_1004"
+        }
       },
       "geometry": {
         "type": "LineString",
@@ -132,9 +150,12 @@
       "type": "Feature",
       "id": "link/7",
       "properties": {
-        "@id": "7",
-        "@type": "link",
-        "id_tag": "way_3022"
+        "id": "7",
+        "type": "link",
+        "meta": {},
+        "tags": {
+          "id_tag": "way_3022"
+        }
       },
       "geometry": {
         "type": "LineString",
@@ -154,9 +175,12 @@
       "type": "Feature",
       "id": "link/8",
       "properties": {
-        "@id": "8",
-        "@type": "link",
-        "id_tag": "way_3022"
+        "id": "8",
+        "type": "link",
+        "meta": {},
+        "tags": {
+          "id_tag": "way_3022"
+        }
       },
       "geometry": {
         "type": "LineString",
@@ -176,9 +200,12 @@
       "type": "Feature",
       "id": "link/9",
       "properties": {
-        "@id": "9",
-        "@type": "link",
-        "id_tag": "way_2001"
+        "id": "9",
+        "type": "link",
+        "meta": {},
+        "tags": {
+          "id_tag": "way_2001"
+        }
       },
       "geometry": {
         "type": "LineString",
@@ -198,9 +225,12 @@
       "type": "Feature",
       "id": "link/10",
       "properties": {
-        "@id": "10",
-        "@type": "link",
-        "id_tag": "way_2001"
+        "id": "10",
+        "type": "link",
+        "meta": {},
+        "tags": {
+          "id_tag": "way_2001"
+        }
       },
       "geometry": {
         "type": "LineString",
@@ -220,9 +250,12 @@
       "type": "Feature",
       "id": "link/11",
       "properties": {
-        "@id": "11",
-        "@type": "link",
-        "id_tag": "way_2002"
+        "id": "11",
+        "type": "link",
+        "meta": {},
+        "tags": {
+          "id_tag": "way_2002"
+        }
       },
       "geometry": {
         "type": "LineString",
@@ -242,9 +275,12 @@
       "type": "Feature",
       "id": "link/12",
       "properties": {
-        "@id": "12",
-        "@type": "link",
-        "id_tag": "way_2002"
+        "id": "12",
+        "type": "link",
+        "meta": {},
+        "tags": {
+          "id_tag": "way_2002"
+        }
       },
       "geometry": {
         "type": "LineString",
@@ -264,10 +300,13 @@
       "type": "Feature",
       "id": "link/13",
       "properties": {
-        "@id": "13",
-        "@type": "link",
-        "_local_to": "1",
-        "id_tag": "way_2003"
+        "id": "13",
+        "type": "link",
+        "meta": {},
+        "tags": {
+          "_local_to": "1",
+          "id_tag": "way_2003"
+        }
       },
       "geometry": {
         "type": "LineString",
@@ -287,10 +326,13 @@
       "type": "Feature",
       "id": "link/14",
       "properties": {
-        "@id": "14",
-        "@type": "link",
-        "_local_from": "1",
-        "id_tag": "way_2003"
+        "id": "14",
+        "type": "link",
+        "meta": {},
+        "tags": {
+          "_local_from": "1",
+          "id_tag": "way_2003"
+        }
       },
       "geometry": {
         "type": "LineString",
@@ -310,9 +352,12 @@
       "type": "Feature",
       "id": "link/15",
       "properties": {
-        "@id": "15",
-        "@type": "link",
-        "id_tag": "way_2004"
+        "id": "15",
+        "type": "link",
+        "meta": {},
+        "tags": {
+          "id_tag": "way_2004"
+        }
       },
       "geometry": {
         "type": "LineString",
@@ -332,10 +377,13 @@
       "type": "Feature",
       "id": "link/16",
       "properties": {
-        "@id": "16",
-        "@type": "link",
-        "_local_id": "1",
-        "id_tag": "way_3111"
+        "id": "16",
+        "type": "link",
+        "meta": {},
+        "tags": {
+          "_local_id": "1",
+          "id_tag": "way_3111"
+        }
       },
       "geometry": {
         "type": "LineString",
@@ -355,10 +403,13 @@
       "type": "Feature",
       "id": "link/17",
       "properties": {
-        "@id": "17",
-        "@type": "link",
-        "_local_id": "1",
-        "id_tag": "way_3111"
+        "id": "17",
+        "type": "link",
+        "meta": {},
+        "tags": {
+          "_local_id": "1",
+          "id_tag": "way_3111"
+        }
       },
       "geometry": {
         "type": "LineString",
@@ -378,10 +429,13 @@
       "type": "Feature",
       "id": "link/18",
       "properties": {
-        "@id": "18",
-        "@type": "link",
-        "_local_id": "2",
-        "id_tag": "way_3112"
+        "id": "18",
+        "type": "link",
+        "meta": {},
+        "tags": {
+          "_local_id": "2",
+          "id_tag": "way_3112"
+        }
       },
       "geometry": {
         "type": "LineString",
@@ -401,10 +455,13 @@
       "type": "Feature",
       "id": "link/19",
       "properties": {
-        "@id": "19",
-        "@type": "link",
-        "_local_id": "2",
-        "id_tag": "way_3112"
+        "id": "19",
+        "type": "link",
+        "meta": {},
+        "tags": {
+          "_local_id": "2",
+          "id_tag": "way_3112"
+        }
       },
       "geometry": {
         "type": "LineString",
@@ -424,9 +481,12 @@
       "type": "Feature",
       "id": "link/20",
       "properties": {
-        "@id": "20",
-        "@type": "link",
-        "id_tag": "way_3001"
+        "id": "20",
+        "type": "link",
+        "meta": {},
+        "tags": {
+          "id_tag": "way_3001"
+        }
       },
       "geometry": {
         "type": "LineString",
@@ -446,9 +506,12 @@
       "type": "Feature",
       "id": "link/21",
       "properties": {
-        "@id": "21",
-        "@type": "link",
-        "id_tag": "way_3003"
+        "id": "21",
+        "type": "link",
+        "meta": {},
+        "tags": {
+          "id_tag": "way_3003"
+        }
       },
       "geometry": {
         "type": "LineString",
@@ -468,9 +531,12 @@
       "type": "Feature",
       "id": "link/22",
       "properties": {
-        "@id": "22",
-        "@type": "link",
-        "id_tag": "way_3004"
+        "id": "22",
+        "type": "link",
+        "meta": {},
+        "tags": {
+          "id_tag": "way_3004"
+        }
       },
       "geometry": {
         "type": "LineString",
@@ -490,9 +556,12 @@
       "type": "Feature",
       "id": "link/23",
       "properties": {
-        "@id": "23",
-        "@type": "link",
-        "id_tag": "way_3005"
+        "id": "23",
+        "type": "link",
+        "meta": {},
+        "tags": {
+          "id_tag": "way_3005"
+        }
       },
       "geometry": {
         "type": "LineString",
@@ -512,9 +581,12 @@
       "type": "Feature",
       "id": "link/24",
       "properties": {
-        "@id": "24",
-        "@type": "link",
-        "id_tag": "way_3002"
+        "id": "24",
+        "type": "link",
+        "meta": {},
+        "tags": {
+          "id_tag": "way_3002"
+        }
       },
       "geometry": {
         "type": "LineString",
@@ -534,10 +606,13 @@
       "type": "Feature",
       "id": "link/25",
       "properties": {
-        "@id": "25",
-        "@type": "link",
-        "_local_id": "2",
-        "id_tag": "way_3122"
+        "id": "25",
+        "type": "link",
+        "meta": {},
+        "tags": {
+          "_local_id": "2",
+          "id_tag": "way_3122"
+        }
       },
       "geometry": {
         "type": "LineString",
@@ -561,10 +636,13 @@
       "type": "Feature",
       "id": "link/26",
       "properties": {
-        "@id": "26",
-        "@type": "link",
-        "_local_id": "1",
-        "id_tag": "way_3121"
+        "id": "26",
+        "type": "link",
+        "meta": {},
+        "tags": {
+          "_local_id": "1",
+          "id_tag": "way_3121"
+        }
       },
       "geometry": {
         "type": "LineString",
@@ -588,10 +666,13 @@
       "type": "Feature",
       "id": "link/27",
       "properties": {
-        "@id": "27",
-        "@type": "link",
-        "_local_id": "1",
-        "id_tag": "way_3131"
+        "id": "27",
+        "type": "link",
+        "meta": {},
+        "tags": {
+          "_local_id": "1",
+          "id_tag": "way_3131"
+        }
       },
       "geometry": {
         "type": "LineString",
@@ -611,9 +692,12 @@
       "type": "Feature",
       "id": "link/28",
       "properties": {
-        "@id": "28",
-        "@type": "link",
-        "id_tag": "way_3131"
+        "id": "28",
+        "type": "link",
+        "meta": {},
+        "tags": {
+          "id_tag": "way_3131"
+        }
       },
       "geometry": {
         "type": "LineString",
@@ -637,10 +721,13 @@
       "type": "Feature",
       "id": "link/29",
       "properties": {
-        "@id": "29",
-        "@type": "link",
-        "_local_id": "2",
-        "id_tag": "way_3131"
+        "id": "29",
+        "type": "link",
+        "meta": {},
+        "tags": {
+          "_local_id": "2",
+          "id_tag": "way_3131"
+        }
       },
       "geometry": {
         "type": "LineString",
@@ -660,9 +747,12 @@
       "type": "Feature",
       "id": "link/30",
       "properties": {
-        "@id": "30",
-        "@type": "link",
-        "id_tag": "way_3131"
+        "id": "30",
+        "type": "link",
+        "meta": {},
+        "tags": {
+          "id_tag": "way_3131"
+        }
       },
       "geometry": {
         "type": "LineString",
@@ -682,9 +772,12 @@
       "type": "Feature",
       "id": "link/31",
       "properties": {
-        "@id": "31",
-        "@type": "link",
-        "id_tag": "way_3011"
+        "id": "31",
+        "type": "link",
+        "meta": {},
+        "tags": {
+          "id_tag": "way_3011"
+        }
       },
       "geometry": {
         "type": "LineString",
@@ -704,9 +797,12 @@
       "type": "Feature",
       "id": "link/32",
       "properties": {
-        "@id": "32",
-        "@type": "link",
-        "id_tag": "way_3012"
+        "id": "32",
+        "type": "link",
+        "meta": {},
+        "tags": {
+          "id_tag": "way_3012"
+        }
       },
       "geometry": {
         "type": "LineString",
@@ -726,10 +822,13 @@
       "type": "Feature",
       "id": "trigraph/33",
       "properties": {
-        "@id": "33",
-        "@type": "trigraph",
-        "id_tag": "rel_1113",
-        "_next": "34"
+        "id": "33",
+        "type": "trigraph",
+        "meta": {},
+        "tags": {
+          "id_tag": "rel_1113",
+          "_next": "34"
+        }
       },
       "geometry": {
         "type": "Point",
@@ -743,10 +842,13 @@
       "type": "Feature",
       "id": "trigraph/34",
       "properties": {
-        "@id": "34",
-        "@type": "trigraph",
-        "_previous": "33",
-        "id_tag": "rel_1113"
+        "id": "34",
+        "type": "trigraph",
+        "meta": {},
+        "tags": {
+          "_previous": "33",
+          "id_tag": "rel_1113"
+        }
       },
       "geometry": {
         "type": "Point",
@@ -760,10 +862,13 @@
       "type": "Feature",
       "id": "trigraph/35",
       "properties": {
-        "@id": "35",
-        "@type": "trigraph",
-        "id_tag": "rel_1125",
-        "_next": "36"
+        "id": "35",
+        "type": "trigraph",
+        "meta": {},
+        "tags": {
+          "id_tag": "rel_1125",
+          "_next": "36"
+        }
       },
       "geometry": {
         "type": "LineString",
@@ -787,11 +892,14 @@
       "type": "Feature",
       "id": "trigraph/36",
       "properties": {
-        "@id": "36",
-        "@type": "trigraph",
-        "_previous": "35",
-        "id_tag": "rel_1125",
-        "_next": "37"
+        "id": "36",
+        "type": "trigraph",
+        "meta": {},
+        "tags": {
+          "_previous": "35",
+          "id_tag": "rel_1125",
+          "_next": "37"
+        }
       },
       "geometry": {
         "type": "LineString",
@@ -811,10 +919,13 @@
       "type": "Feature",
       "id": "trigraph/37",
       "properties": {
-        "@id": "37",
-        "@type": "trigraph",
-        "_previous": "36",
-        "id_tag": "rel_1125"
+        "id": "37",
+        "type": "trigraph",
+        "meta": {},
+        "tags": {
+          "_previous": "36",
+          "id_tag": "rel_1125"
+        }
       },
       "geometry": {
         "type": "LineString",
@@ -834,9 +945,12 @@
       "type": "Feature",
       "id": "trigraph/38",
       "properties": {
-        "@id": "38",
-        "@type": "trigraph",
-        "id_tag": "rel_1126"
+        "id": "38",
+        "type": "trigraph",
+        "meta": {},
+        "tags": {
+          "id_tag": "rel_1126"
+        }
       },
       "geometry": {
         "type": "LineString",
@@ -856,9 +970,12 @@
       "type": "Feature",
       "id": "trigraph/39",
       "properties": {
-        "@id": "39",
-        "@type": "trigraph",
-        "id_tag": "rel_1126"
+        "id": "39",
+        "type": "trigraph",
+        "meta": {},
+        "tags": {
+          "id_tag": "rel_1126"
+        }
       },
       "geometry": {
         "type": "LineString",
@@ -878,9 +995,12 @@
       "type": "Feature",
       "id": "trigraph/40",
       "properties": {
-        "@id": "40",
-        "@type": "trigraph",
-        "id_tag": "rel_1111"
+        "id": "40",
+        "type": "trigraph",
+        "meta": {},
+        "tags": {
+          "id_tag": "rel_1111"
+        }
       },
       "geometry": {
         "type": "Point",
@@ -894,10 +1014,13 @@
       "type": "Feature",
       "id": "trigraph/41",
       "properties": {
-        "@id": "41",
-        "@type": "trigraph",
-        "id_tag": "rel_1112",
-        "_next": "42"
+        "id": "41",
+        "type": "trigraph",
+        "meta": {},
+        "tags": {
+          "id_tag": "rel_1112",
+          "_next": "42"
+        }
       },
       "geometry": {
         "type": "Point",
@@ -911,10 +1034,13 @@
       "type": "Feature",
       "id": "trigraph/42",
       "properties": {
-        "@id": "42",
-        "@type": "trigraph",
-        "_previous": "41",
-        "id_tag": "rel_1112"
+        "id": "42",
+        "type": "trigraph",
+        "meta": {},
+        "tags": {
+          "_previous": "41",
+          "id_tag": "rel_1112"
+        }
       },
       "geometry": {
         "type": "Point",
@@ -928,11 +1054,14 @@
       "type": "Feature",
       "id": "trigraph/43",
       "properties": {
-        "@id": "43",
-        "@type": "trigraph",
-        "_local_ref": "1",
-        "id_tag": "rel_1114",
-        "_next": "44"
+        "id": "43",
+        "type": "trigraph",
+        "meta": {},
+        "tags": {
+          "_local_ref": "1",
+          "id_tag": "rel_1114",
+          "_next": "44"
+        }
       },
       "geometry": {
         "type": "Point",
@@ -946,11 +1075,14 @@
       "type": "Feature",
       "id": "trigraph/44",
       "properties": {
-        "@id": "44",
-        "@type": "trigraph",
-        "_local_ref": "2",
-        "_previous": "43",
-        "id_tag": "rel_1114"
+        "id": "44",
+        "type": "trigraph",
+        "meta": {},
+        "tags": {
+          "_local_ref": "2",
+          "_previous": "43",
+          "id_tag": "rel_1114"
+        }
       },
       "geometry": {
         "type": "Point",
@@ -964,11 +1096,14 @@
       "type": "Feature",
       "id": "trigraph/45",
       "properties": {
-        "@id": "45",
-        "@type": "trigraph",
-        "_local_ref": "1",
-        "id_tag": "rel_1131",
-        "_next": "46"
+        "id": "45",
+        "type": "trigraph",
+        "meta": {},
+        "tags": {
+          "_local_ref": "1",
+          "id_tag": "rel_1131",
+          "_next": "46"
+        }
       },
       "geometry": {
         "type": "Point",
@@ -982,11 +1117,14 @@
       "type": "Feature",
       "id": "trigraph/46",
       "properties": {
-        "@id": "46",
-        "@type": "trigraph",
-        "_previous": "45",
-        "_vertex_local_from": "2",
-        "id_tag": "rel_1131"
+        "id": "46",
+        "type": "trigraph",
+        "meta": {},
+        "tags": {
+          "_previous": "45",
+          "_vertex_local_from": "2",
+          "id_tag": "rel_1131"
+        }
       },
       "geometry": {
         "type": "LineString",
@@ -1006,9 +1144,12 @@
       "type": "Feature",
       "id": "trigraph/47",
       "properties": {
-        "@id": "47",
-        "@type": "trigraph",
-        "id_tag": "rel_1121"
+        "id": "47",
+        "type": "trigraph",
+        "meta": {},
+        "tags": {
+          "id_tag": "rel_1121"
+        }
       },
       "geometry": {
         "type": "LineString",
@@ -1028,10 +1169,13 @@
       "type": "Feature",
       "id": "trigraph/48",
       "properties": {
-        "@id": "48",
-        "@type": "trigraph",
-        "id_tag": "rel_1122",
-        "_next": "49"
+        "id": "48",
+        "type": "trigraph",
+        "meta": {},
+        "tags": {
+          "id_tag": "rel_1122",
+          "_next": "49"
+        }
       },
       "geometry": {
         "type": "LineString",
@@ -1051,10 +1195,13 @@
       "type": "Feature",
       "id": "trigraph/49",
       "properties": {
-        "@id": "49",
-        "@type": "trigraph",
-        "_previous": "48",
-        "id_tag": "rel_1122"
+        "id": "49",
+        "type": "trigraph",
+        "meta": {},
+        "tags": {
+          "_previous": "48",
+          "id_tag": "rel_1122"
+        }
       },
       "geometry": {
         "type": "LineString",
@@ -1074,10 +1221,13 @@
       "type": "Feature",
       "id": "trigraph/50",
       "properties": {
-        "@id": "50",
-        "@type": "trigraph",
-        "id_tag": "rel_1123",
-        "_next": "51"
+        "id": "50",
+        "type": "trigraph",
+        "meta": {},
+        "tags": {
+          "id_tag": "rel_1123",
+          "_next": "51"
+        }
       },
       "geometry": {
         "type": "LineString",
@@ -1101,11 +1251,14 @@
       "type": "Feature",
       "id": "trigraph/51",
       "properties": {
-        "@id": "51",
-        "@type": "trigraph",
-        "_previous": "50",
-        "id_tag": "rel_1123",
-        "_next": "52"
+        "id": "51",
+        "type": "trigraph",
+        "meta": {},
+        "tags": {
+          "_previous": "50",
+          "id_tag": "rel_1123",
+          "_next": "52"
+        }
       },
       "geometry": {
         "type": "LineString",
@@ -1125,10 +1278,13 @@
       "type": "Feature",
       "id": "trigraph/52",
       "properties": {
-        "@id": "52",
-        "@type": "trigraph",
-        "_previous": "51",
-        "id_tag": "rel_1123"
+        "id": "52",
+        "type": "trigraph",
+        "meta": {},
+        "tags": {
+          "_previous": "51",
+          "id_tag": "rel_1123"
+        }
       },
       "geometry": {
         "type": "LineString",
@@ -1148,11 +1304,14 @@
       "type": "Feature",
       "id": "trigraph/53",
       "properties": {
-        "@id": "53",
-        "@type": "trigraph",
-        "_local_ref": "1",
-        "id_tag": "rel_1127",
-        "_next": "54"
+        "id": "53",
+        "type": "trigraph",
+        "meta": {},
+        "tags": {
+          "_local_ref": "1",
+          "id_tag": "rel_1127",
+          "_next": "54"
+        }
       },
       "geometry": {
         "type": "LineString",
@@ -1172,11 +1331,14 @@
       "type": "Feature",
       "id": "trigraph/54",
       "properties": {
-        "@id": "54",
-        "@type": "trigraph",
-        "_previous": "53",
-        "id_tag": "rel_1127",
-        "_next": "55"
+        "id": "54",
+        "type": "trigraph",
+        "meta": {},
+        "tags": {
+          "_previous": "53",
+          "id_tag": "rel_1127",
+          "_next": "55"
+        }
       },
       "geometry": {
         "type": "LineString",
@@ -1200,12 +1362,15 @@
       "type": "Feature",
       "id": "trigraph/55",
       "properties": {
-        "@id": "55",
-        "@type": "trigraph",
-        "_local_ref": "2",
-        "_previous": "54",
-        "id_tag": "rel_1127",
-        "_next": "56"
+        "id": "55",
+        "type": "trigraph",
+        "meta": {},
+        "tags": {
+          "_local_ref": "2",
+          "_previous": "54",
+          "id_tag": "rel_1127",
+          "_next": "56"
+        }
       },
       "geometry": {
         "type": "LineString",
@@ -1225,10 +1390,13 @@
       "type": "Feature",
       "id": "trigraph/56",
       "properties": {
-        "@id": "56",
-        "@type": "trigraph",
-        "_previous": "55",
-        "id_tag": "rel_1127"
+        "id": "56",
+        "type": "trigraph",
+        "meta": {},
+        "tags": {
+          "_previous": "55",
+          "id_tag": "rel_1127"
+        }
       },
       "geometry": {
         "type": "LineString",
@@ -1248,10 +1416,13 @@
       "type": "Feature",
       "id": "trigraph/57",
       "properties": {
-        "@id": "57",
-        "@type": "trigraph",
-        "id_tag": "rel_1124",
-        "_next": "58"
+        "id": "57",
+        "type": "trigraph",
+        "meta": {},
+        "tags": {
+          "id_tag": "rel_1124",
+          "_next": "58"
+        }
       },
       "geometry": {
         "type": "LineString",
@@ -1271,10 +1442,13 @@
       "type": "Feature",
       "id": "trigraph/58",
       "properties": {
-        "@id": "58",
-        "@type": "trigraph",
-        "_previous": "57",
-        "id_tag": "rel_1124"
+        "id": "58",
+        "type": "trigraph",
+        "meta": {},
+        "tags": {
+          "_previous": "57",
+          "id_tag": "rel_1124"
+        }
       },
       "geometry": {
         "type": "LineString",
@@ -1294,10 +1468,13 @@
       "type": "Feature",
       "id": "trigraph/59",
       "properties": {
-        "@id": "59",
-        "@type": "trigraph",
-        "id_tag": "rel_1161",
-        "_next": "60"
+        "id": "59",
+        "type": "trigraph",
+        "meta": {},
+        "tags": {
+          "id_tag": "rel_1161",
+          "_next": "60"
+        }
       },
       "geometry": {
         "type": "LineString",
@@ -1317,10 +1494,13 @@
       "type": "Feature",
       "id": "trigraph/60",
       "properties": {
-        "@id": "60",
-        "@type": "trigraph",
-        "_previous": "59",
-        "id_tag": "rel_1161"
+        "id": "60",
+        "type": "trigraph",
+        "meta": {},
+        "tags": {
+          "_previous": "59",
+          "id_tag": "rel_1161"
+        }
       },
       "geometry": {
         "type": "LineString",
@@ -1340,9 +1520,12 @@
       "type": "Feature",
       "id": "trigraph/61",
       "properties": {
-        "@id": "61",
-        "@type": "trigraph",
-        "id_tag": "rel_1162"
+        "id": "61",
+        "type": "trigraph",
+        "meta": {},
+        "tags": {
+          "id_tag": "rel_1162"
+        }
       },
       "geometry": {
         "type": "LineString",
@@ -1362,9 +1545,12 @@
       "type": "Feature",
       "id": "trigraph/62",
       "properties": {
-        "@id": "62",
-        "@type": "trigraph",
-        "id_tag": "rel_1162"
+        "id": "62",
+        "type": "trigraph",
+        "meta": {},
+        "tags": {
+          "id_tag": "rel_1162"
+        }
       },
       "geometry": {
         "type": "LineString",
@@ -1384,10 +1570,13 @@
       "type": "Feature",
       "id": "trigraph/63",
       "properties": {
-        "@id": "63",
-        "@type": "trigraph",
-        "id_tag": "rel_1128",
-        "_next": "64"
+        "id": "63",
+        "type": "trigraph",
+        "meta": {},
+        "tags": {
+          "id_tag": "rel_1128",
+          "_next": "64"
+        }
       },
       "geometry": {
         "type": "LineString",
@@ -1407,11 +1596,14 @@
       "type": "Feature",
       "id": "trigraph/64",
       "properties": {
-        "@id": "64",
-        "@type": "trigraph",
-        "_previous": "63",
-        "id_tag": "rel_1128",
-        "_next": "65"
+        "id": "64",
+        "type": "trigraph",
+        "meta": {},
+        "tags": {
+          "_previous": "63",
+          "id_tag": "rel_1128",
+          "_next": "65"
+        }
       },
       "geometry": {
         "type": "LineString",
@@ -1431,11 +1623,14 @@
       "type": "Feature",
       "id": "trigraph/65",
       "properties": {
-        "@id": "65",
-        "@type": "trigraph",
-        "_previous": "64",
-        "id_tag": "rel_1128",
-        "_next": "66"
+        "id": "65",
+        "type": "trigraph",
+        "meta": {},
+        "tags": {
+          "_previous": "64",
+          "id_tag": "rel_1128",
+          "_next": "66"
+        }
       },
       "geometry": {
         "type": "LineString",
@@ -1455,10 +1650,13 @@
       "type": "Feature",
       "id": "trigraph/66",
       "properties": {
-        "@id": "66",
-        "@type": "trigraph",
-        "_previous": "65",
-        "id_tag": "rel_1128"
+        "id": "66",
+        "type": "trigraph",
+        "meta": {},
+        "tags": {
+          "_previous": "65",
+          "id_tag": "rel_1128"
+        }
       },
       "geometry": {
         "type": "LineString",

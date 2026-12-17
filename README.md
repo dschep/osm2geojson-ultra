@@ -38,14 +38,14 @@ Installation:
 Usage:
 
 ```js
-import osm2geojson from 'osm2geojson-ultra';
+import { osm2geojson } from 'osm2geojson-ultra';
 let geojson = osm2geojson(osm, opts);
 ```
 
 ### In the Browser
 ```html
 <script type="module">
-    import osm2geojson from 'https://esm.sh/osm2geojson-ultra';
+    import { osm2geojson } from 'https://esm.sh/osm2geojson-ultra';
     let geojson = osm2geojson(osm, opts);
 </script>
 ```

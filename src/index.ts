@@ -4,7 +4,9 @@ import analyzeFeaturesFromJson from "./json.js";
 import analyzeFeaturesFromXml from "./xml.js";
 import type { polygonTags } from "./polygonTags.js";
 
-interface IOptions {
+export { polygonTags };
+
+export interface osm2geojsonOptions {
   /**
    * An OSM element ID in the form of type/id, eg: way/123 to create a GeoJSON representation of.
    * If not present, all tagged objects will be converted.
@@ -32,9 +34,9 @@ function detectFormat(
   return "invalid";
 }
 
-function osm2geojson(
+export function osm2geojson(
   osm: string | { [k: string]: any },
-  opts?: IOptions,
+  opts?: osm2geojsonOptions,
 ): FeatureCollection<GeometryObject> | Feature<any, any> | undefined {
   let format = detectFormat(osm);
 
@@ -49,7 +51,11 @@ function osm2geojson(
   }
 
   if (format === "json") {
-    analyzeFeaturesFromJson(osm as { [k: string]: any }, refElements, opts?.polygonTags);
+    analyzeFeaturesFromJson(
+      osm as { [k: string]: any },
+      refElements,
+      opts?.polygonTags,
+    );
   } else if (format === "xml") {
     analyzeFeaturesFromXml(osm as string, refElements, opts?.polygonTags);
   }
@@ -73,5 +79,3 @@ function osm2geojson(
 
   return { type: "FeatureCollection", features: featureArray };
 }
-
-export default osm2geojson;

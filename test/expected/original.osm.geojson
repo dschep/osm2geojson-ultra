@@ -5,11 +5,14 @@
       "type": "Feature",
       "id": "node/196017733",
       "properties": {
-        "@id": "196017733",
-        "@type": "node",
-        "@version": "3",
-        "@timestamp": "2010-10-21T18:05:42Z",
-        "@changeset": "0"
+        "id": "196017733",
+        "type": "node",
+        "meta": {
+          "version": "3",
+          "timestamp": "2010-10-21T18:05:42Z",
+          "changeset": "0"
+        },
+        "tags": {}
       },
       "geometry": {
         "type": "Point",
@@ -23,11 +26,14 @@
       "type": "Feature",
       "id": "node/196017747",
       "properties": {
-        "@id": "196017747",
-        "@type": "node",
-        "@version": "4",
-        "@timestamp": "2014-12-26T07:20:22Z",
-        "@changeset": "0"
+        "id": "196017747",
+        "type": "node",
+        "meta": {
+          "version": "4",
+          "timestamp": "2014-12-26T07:20:22Z",
+          "changeset": "0"
+        },
+        "tags": {}
       },
       "geometry": {
         "type": "Point",
@@ -41,11 +47,14 @@
       "type": "Feature",
       "id": "node/196017762",
       "properties": {
-        "@id": "196017762",
-        "@type": "node",
-        "@version": "4",
-        "@timestamp": "2014-12-26T07:20:22Z",
-        "@changeset": "0"
+        "id": "196017762",
+        "type": "node",
+        "meta": {
+          "version": "4",
+          "timestamp": "2014-12-26T07:20:22Z",
+          "changeset": "0"
+        },
+        "tags": {}
       },
       "geometry": {
         "type": "Point",
@@ -59,11 +68,14 @@
       "type": "Feature",
       "id": "node/196017768",
       "properties": {
-        "@id": "196017768",
-        "@type": "node",
-        "@version": "4",
-        "@timestamp": "2014-12-26T07:20:22Z",
-        "@changeset": "0"
+        "id": "196017768",
+        "type": "node",
+        "meta": {
+          "version": "4",
+          "timestamp": "2014-12-26T07:20:22Z",
+          "changeset": "0"
+        },
+        "tags": {}
       },
       "geometry": {
         "type": "Point",
@@ -77,11 +89,14 @@
       "type": "Feature",
       "id": "node/196017780",
       "properties": {
-        "@id": "196017780",
-        "@type": "node",
-        "@version": "4",
-        "@timestamp": "2014-12-26T07:20:22Z",
-        "@changeset": "0"
+        "id": "196017780",
+        "type": "node",
+        "meta": {
+          "version": "4",
+          "timestamp": "2014-12-26T07:20:22Z",
+          "changeset": "0"
+        },
+        "tags": {}
       },
       "geometry": {
         "type": "Point",
@@ -95,11 +110,14 @@
       "type": "Feature",
       "id": "node/196017806",
       "properties": {
-        "@id": "196017806",
-        "@type": "node",
-        "@version": "4",
-        "@timestamp": "2014-12-26T07:20:22Z",
-        "@changeset": "0"
+        "id": "196017806",
+        "type": "node",
+        "meta": {
+          "version": "4",
+          "timestamp": "2014-12-26T07:20:22Z",
+          "changeset": "0"
+        },
+        "tags": {}
       },
       "geometry": {
         "type": "Point",
@@ -113,11 +131,14 @@
       "type": "Feature",
       "id": "node/196017819",
       "properties": {
-        "@id": "196017819",
-        "@type": "node",
-        "@version": "4",
-        "@timestamp": "2014-12-26T07:20:22Z",
-        "@changeset": "0"
+        "id": "196017819",
+        "type": "node",
+        "meta": {
+          "version": "4",
+          "timestamp": "2014-12-26T07:20:22Z",
+          "changeset": "0"
+        },
+        "tags": {}
       },
       "geometry": {
         "type": "Point",
@@ -131,11 +152,14 @@
       "type": "Feature",
       "id": "node/196017848",
       "properties": {
-        "@id": "196017848",
-        "@type": "node",
-        "@version": "4",
-        "@timestamp": "2014-12-26T07:20:22Z",
-        "@changeset": "0"
+        "id": "196017848",
+        "type": "node",
+        "meta": {
+          "version": "4",
+          "timestamp": "2014-12-26T07:20:22Z",
+          "changeset": "0"
+        },
+        "tags": {}
       },
       "geometry": {
         "type": "Point",
@@ -149,11 +173,14 @@
       "type": "Feature",
       "id": "node/196017940",
       "properties": {
-        "@id": "196017940",
-        "@type": "node",
-        "@version": "4",
-        "@timestamp": "2014-12-26T07:20:22Z",
-        "@changeset": "0"
+        "id": "196017940",
+        "type": "node",
+        "meta": {
+          "version": "4",
+          "timestamp": "2014-12-26T07:20:22Z",
+          "changeset": "0"
+        },
+        "tags": {}
       },
       "geometry": {
         "type": "Point",
@@ -167,11 +194,14 @@
       "type": "Feature",
       "id": "node/196041737",
       "properties": {
-        "@id": "196041737",
-        "@type": "node",
-        "@version": "6",
-        "@timestamp": "2016-10-19T23:49:48Z",
-        "@changeset": "0"
+        "id": "196041737",
+        "type": "node",
+        "meta": {
+          "version": "6",
+          "timestamp": "2016-10-19T23:49:48Z",
+          "changeset": "0"
+        },
+        "tags": {}
       },
       "geometry": {
         "type": "Point",
@@ -185,11 +215,14 @@
       "type": "Feature",
       "id": "node/196042012",
       "properties": {
-        "@id": "196042012",
-        "@type": "node",
-        "@version": "4",
-        "@timestamp": "2016-11-28T11:07:55Z",
-        "@changeset": "0"
+        "id": "196042012",
+        "type": "node",
+        "meta": {
+          "version": "4",
+          "timestamp": "2016-11-28T11:07:55Z",
+          "changeset": "0"
+        },
+        "tags": {}
       },
       "geometry": {
         "type": "Point",
@@ -203,11 +236,14 @@
       "type": "Feature",
       "id": "node/196042162",
       "properties": {
-        "@id": "196042162",
-        "@type": "node",
-        "@version": "9",
-        "@timestamp": "2010-05-23T23:09:33Z",
-        "@changeset": "0"
+        "id": "196042162",
+        "type": "node",
+        "meta": {
+          "version": "9",
+          "timestamp": "2010-05-23T23:09:33Z",
+          "changeset": "0"
+        },
+        "tags": {}
       },
       "geometry": {
         "type": "Point",
@@ -221,43 +257,47 @@
       "type": "Feature",
       "id": "node/207689592",
       "properties": {
-        "@id": "207689592",
-        "@type": "node",
-        "@version": "20",
-        "@timestamp": "2018-12-20T16:32:28Z",
-        "@changeset": "0",
-        "addr:postcode": "790-8571",
-        "admin_level": "7",
-        "capital": "4",
-        "int_name": "Matsuyama",
-        "is_in:continent": "Asia",
-        "is_in:country": "Japan",
-        "is_in:country_code": "JP",
-        "is_in:island": "Shikoku",
-        "is_in:region": "愛媛県 (Ehime Prefecture)",
-        "is_in:state": "四国 (Shikoku)",
-        "name": "松山市",
-        "name:ar": "ماتسوياما، إهيمه",
-        "name:de": "Matsuyama",
-        "name:en": "Matsuyama",
-        "name:es": "Matsuyama",
-        "name:et": "Matsuyama",
-        "name:fr": "Matsuyama",
-        "name:ja": "松山市",
-        "name:ja_kana": "まつやまし",
-        "name:ja_rm": "Matsuyama-shi",
-        "name:ko": "마쓰야마시",
-        "name:lt": "Macujama",
-        "name:pl": "Matsuyama",
-        "name:ru": "Мацуяма",
-        "name:uk": "Мацуяма",
-        "place": "city",
-        "population": "512604",
-        "population:date": "2017",
-        "source:population": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E5%B1%B1%E5%B8%82",
-        "website": "http://www.city.matsuyama.ehime.jp/",
-        "wikidata": "Q200022",
-        "wikipedia": "ja:松山市"
+        "id": "207689592",
+        "type": "node",
+        "meta": {
+          "version": "20",
+          "timestamp": "2018-12-20T16:32:28Z",
+          "changeset": "0"
+        },
+        "tags": {
+          "addr:postcode": "790-8571",
+          "admin_level": "7",
+          "capital": "4",
+          "int_name": "Matsuyama",
+          "is_in:continent": "Asia",
+          "is_in:country": "Japan",
+          "is_in:country_code": "JP",
+          "is_in:island": "Shikoku",
+          "is_in:region": "愛媛県 (Ehime Prefecture)",
+          "is_in:state": "四国 (Shikoku)",
+          "name": "松山市",
+          "name:ar": "ماتسوياما، إهيمه",
+          "name:de": "Matsuyama",
+          "name:en": "Matsuyama",
+          "name:es": "Matsuyama",
+          "name:et": "Matsuyama",
+          "name:fr": "Matsuyama",
+          "name:ja": "松山市",
+          "name:ja_kana": "まつやまし",
+          "name:ja_rm": "Matsuyama-shi",
+          "name:ko": "마쓰야마시",
+          "name:lt": "Macujama",
+          "name:pl": "Matsuyama",
+          "name:ru": "Мацуяма",
+          "name:uk": "Мацуяма",
+          "place": "city",
+          "population": "512604",
+          "population:date": "2017",
+          "source:population": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E5%B1%B1%E5%B8%82",
+          "website": "http://www.city.matsuyama.ehime.jp/",
+          "wikidata": "Q200022",
+          "wikipedia": "ja:松山市"
+        }
       },
       "geometry": {
         "type": "Point",
@@ -271,14 +311,18 @@
       "type": "Feature",
       "id": "node/261586262",
       "properties": {
-        "@id": "261586262",
-        "@type": "node",
-        "@version": "13",
-        "@timestamp": "2014-12-18T07:59:57Z",
-        "@changeset": "0",
-        "name": "徳島本町",
-        "highway": "traffic_signals",
-        "name:en": "Tokushimahoncho"
+        "id": "261586262",
+        "type": "node",
+        "meta": {
+          "version": "13",
+          "timestamp": "2014-12-18T07:59:57Z",
+          "changeset": "0"
+        },
+        "tags": {
+          "name": "徳島本町",
+          "highway": "traffic_signals",
+          "name:en": "Tokushimahoncho"
+        }
       },
       "geometry": {
         "type": "Point",
@@ -292,12 +336,16 @@
       "type": "Feature",
       "id": "node/262277208",
       "properties": {
-        "@id": "262277208",
-        "@type": "node",
-        "@version": "7",
-        "@timestamp": "2008-10-05T09:51:55Z",
-        "@changeset": "0",
-        "highway": "traffic_signals"
+        "id": "262277208",
+        "type": "node",
+        "meta": {
+          "version": "7",
+          "timestamp": "2008-10-05T09:51:55Z",
+          "changeset": "0"
+        },
+        "tags": {
+          "highway": "traffic_signals"
+        }
       },
       "geometry": {
         "type": "Point",
@@ -311,12 +359,16 @@
       "type": "Feature",
       "id": "node/263200645",
       "properties": {
-        "@id": "263200645",
-        "@type": "node",
-        "@version": "3",
-        "@timestamp": "2008-05-19T10:34:53Z",
-        "@changeset": "0",
-        "highway": "traffic_signals"
+        "id": "263200645",
+        "type": "node",
+        "meta": {
+          "version": "3",
+          "timestamp": "2008-05-19T10:34:53Z",
+          "changeset": "0"
+        },
+        "tags": {
+          "highway": "traffic_signals"
+        }
       },
       "geometry": {
         "type": "Point",
@@ -330,13 +382,17 @@
       "type": "Feature",
       "id": "node/265554351",
       "properties": {
-        "@id": "265554351",
-        "@type": "node",
-        "@version": "9",
-        "@timestamp": "2015-09-21T07:10:47Z",
-        "@changeset": "0",
-        "highway": "traffic_signals",
-        "description": "押しボタン式信号"
+        "id": "265554351",
+        "type": "node",
+        "meta": {
+          "version": "9",
+          "timestamp": "2015-09-21T07:10:47Z",
+          "changeset": "0"
+        },
+        "tags": {
+          "highway": "traffic_signals",
+          "description": "押しボタン式信号"
+        }
       },
       "geometry": {
         "type": "Point",
@@ -350,15 +406,19 @@
       "type": "Feature",
       "id": "node/691563006",
       "properties": {
-        "@id": "691563006",
-        "@type": "node",
-        "@version": "4",
-        "@timestamp": "2014-11-28T13:24:14Z",
-        "@changeset": "0",
-        "name": "松前町",
-        "place": "town",
-        "name:en": "Masaki",
-        "name:ja": "松前町"
+        "id": "691563006",
+        "type": "node",
+        "meta": {
+          "version": "4",
+          "timestamp": "2014-11-28T13:24:14Z",
+          "changeset": "0"
+        },
+        "tags": {
+          "name": "松前町",
+          "place": "town",
+          "name:en": "Masaki",
+          "name:ja": "松前町"
+        }
       },
       "geometry": {
         "type": "Point",
@@ -372,13 +432,17 @@
       "type": "Feature",
       "id": "way/303963885",
       "properties": {
-        "@id": "303963885",
-        "@type": "way",
-        "@version": "4",
-        "@timestamp": "2015-02-28T07:41:43Z",
-        "@changeset": "0",
-        "boundary": "administrative",
-        "admin_level": "6"
+        "id": "303963885",
+        "type": "way",
+        "meta": {
+          "version": "4",
+          "timestamp": "2015-02-28T07:41:43Z",
+          "changeset": "0"
+        },
+        "tags": {
+          "boundary": "administrative",
+          "admin_level": "6"
+        }
       },
       "geometry": {
         "type": "LineString",
@@ -1006,13 +1070,17 @@
       "type": "Feature",
       "id": "way/303964442",
       "properties": {
-        "@id": "303964442",
-        "@type": "way",
-        "@version": "2",
-        "@timestamp": "2015-02-28T07:41:46Z",
-        "@changeset": "0",
-        "boundary": "administrative",
-        "admin_level": "7"
+        "id": "303964442",
+        "type": "way",
+        "meta": {
+          "version": "2",
+          "timestamp": "2015-02-28T07:41:46Z",
+          "changeset": "0"
+        },
+        "tags": {
+          "boundary": "administrative",
+          "admin_level": "7"
+        }
       },
       "geometry": {
         "type": "LineString",
@@ -1080,13 +1148,17 @@
       "type": "Feature",
       "id": "way/303782426",
       "properties": {
-        "@id": "303782426",
-        "@type": "way",
-        "@version": "8",
-        "@timestamp": "2015-12-16T10:23:11Z",
-        "@changeset": "0",
-        "boundary": "administrative",
-        "admin_level": "6"
+        "id": "303782426",
+        "type": "way",
+        "meta": {
+          "version": "8",
+          "timestamp": "2015-12-16T10:23:11Z",
+          "changeset": "0"
+        },
+        "tags": {
+          "boundary": "administrative",
+          "admin_level": "6"
+        }
       },
       "geometry": {
         "type": "LineString",
@@ -2390,13 +2462,17 @@
       "type": "Feature",
       "id": "way/316158505",
       "properties": {
-        "@id": "316158505",
-        "@type": "way",
-        "@version": "2",
-        "@timestamp": "2015-02-28T07:42:40Z",
-        "@changeset": "0",
-        "boundary": "administrative",
-        "admin_level": "6"
+        "id": "316158505",
+        "type": "way",
+        "meta": {
+          "version": "2",
+          "timestamp": "2015-02-28T07:42:40Z",
+          "changeset": "0"
+        },
+        "tags": {
+          "boundary": "administrative",
+          "admin_level": "6"
+        }
       },
       "geometry": {
         "type": "LineString",
@@ -2424,13 +2500,17 @@
       "type": "Feature",
       "id": "way/316158506",
       "properties": {
-        "@id": "316158506",
-        "@type": "way",
-        "@version": "2",
-        "@timestamp": "2015-02-28T07:42:40Z",
-        "@changeset": "0",
-        "boundary": "administrative",
-        "admin_level": "6"
+        "id": "316158506",
+        "type": "way",
+        "meta": {
+          "version": "2",
+          "timestamp": "2015-02-28T07:42:40Z",
+          "changeset": "0"
+        },
+        "tags": {
+          "boundary": "administrative",
+          "admin_level": "6"
+        }
       },
       "geometry": {
         "type": "LineString",
@@ -2458,14 +2538,18 @@
       "type": "Feature",
       "id": "way/23959494",
       "properties": {
-        "@id": "23959494",
-        "@type": "way",
-        "@version": "15",
-        "@timestamp": "2015-05-28T11:01:44Z",
-        "@changeset": "0",
-        "ref": "38",
-        "name": "沖ノ洲徳島本町線",
-        "highway": "primary"
+        "id": "23959494",
+        "type": "way",
+        "meta": {
+          "version": "15",
+          "timestamp": "2015-05-28T11:01:44Z",
+          "changeset": "0"
+        },
+        "tags": {
+          "ref": "38",
+          "name": "沖ノ洲徳島本町線",
+          "highway": "primary"
+        }
       },
       "geometry": {
         "type": "LineString",
@@ -2509,14 +2593,18 @@
       "type": "Feature",
       "id": "way/341685485",
       "properties": {
-        "@id": "341685485",
-        "@type": "way",
-        "@version": "3",
-        "@timestamp": "2015-11-23T07:21:45Z",
-        "@changeset": "0",
-        "ref": "38",
-        "bridge": "yes",
-        "highway": "primary"
+        "id": "341685485",
+        "type": "way",
+        "meta": {
+          "version": "3",
+          "timestamp": "2015-11-23T07:21:45Z",
+          "changeset": "0"
+        },
+        "tags": {
+          "ref": "38",
+          "bridge": "yes",
+          "highway": "primary"
+        }
       },
       "geometry": {
         "type": "LineString",
@@ -2536,14 +2624,18 @@
       "type": "Feature",
       "id": "way/341685484",
       "properties": {
-        "@id": "341685484",
-        "@type": "way",
-        "@version": "2",
-        "@timestamp": "2015-05-28T11:01:43Z",
-        "@changeset": "0",
-        "ref": "38",
-        "name": "沖ノ洲徳島本町線",
-        "highway": "primary"
+        "id": "341685484",
+        "type": "way",
+        "meta": {
+          "version": "2",
+          "timestamp": "2015-05-28T11:01:43Z",
+          "changeset": "0"
+        },
+        "tags": {
+          "ref": "38",
+          "name": "沖ノ洲徳島本町線",
+          "highway": "primary"
+        }
       },
       "geometry": {
         "type": "LineString",
@@ -2595,13 +2687,17 @@
       "type": "Feature",
       "id": "way/23963533",
       "properties": {
-        "@id": "23963533",
-        "@type": "way",
-        "@version": "8",
-        "@timestamp": "2008-05-10T23:39:49Z",
-        "@changeset": "0",
-        "highway": "unclassified",
-        "created_by": "Potlatch 0.9"
+        "id": "23963533",
+        "type": "way",
+        "meta": {
+          "version": "8",
+          "timestamp": "2008-05-10T23:39:49Z",
+          "changeset": "0"
+        },
+        "tags": {
+          "highway": "unclassified",
+          "created_by": "Potlatch 0.9"
+        }
       },
       "geometry": {
         "type": "LineString",
@@ -2621,17 +2717,21 @@
       "type": "Feature",
       "id": "way/24224219",
       "properties": {
-        "@id": "24224219",
-        "@type": "way",
-        "@version": "7",
-        "@timestamp": "2008-06-05T04:40:10Z",
-        "@changeset": "0",
-        "lanes": "4",
-        "layer": "2",
-        "bridge": "yes",
-        "highway": "primary",
-        "name:ja": "福島橋",
-        "created_by": "Potlatch 0.9c"
+        "id": "24224219",
+        "type": "way",
+        "meta": {
+          "version": "7",
+          "timestamp": "2008-06-05T04:40:10Z",
+          "changeset": "0"
+        },
+        "tags": {
+          "lanes": "4",
+          "layer": "2",
+          "bridge": "yes",
+          "highway": "primary",
+          "name:ja": "福島橋",
+          "created_by": "Potlatch 0.9c"
+        }
       },
       "geometry": {
         "type": "LineString",
@@ -2651,15 +2751,19 @@
       "type": "Feature",
       "id": "way/24430445",
       "properties": {
-        "@id": "24430445",
-        "@type": "way",
-        "@version": "10",
-        "@timestamp": "2015-05-28T11:10:08Z",
-        "@changeset": "0",
-        "name": "沖ノ洲徳島本町線",
-        "lanes": "2",
-        "oneway": "yes",
-        "highway": "primary"
+        "id": "24430445",
+        "type": "way",
+        "meta": {
+          "version": "10",
+          "timestamp": "2015-05-28T11:10:08Z",
+          "changeset": "0"
+        },
+        "tags": {
+          "name": "沖ノ洲徳島本町線",
+          "lanes": "2",
+          "oneway": "yes",
+          "highway": "primary"
+        }
       },
       "geometry": {
         "type": "LineString",
@@ -2747,16 +2851,20 @@
       "type": "Feature",
       "id": "way/24432883",
       "properties": {
-        "@id": "24432883",
-        "@type": "way",
-        "@version": "10",
-        "@timestamp": "2015-05-28T11:10:08Z",
-        "@changeset": "0",
-        "ref": "38",
-        "name": "沖ノ洲徳島本町線",
-        "lanes": "2",
-        "oneway": "yes",
-        "highway": "primary"
+        "id": "24432883",
+        "type": "way",
+        "meta": {
+          "version": "10",
+          "timestamp": "2015-05-28T11:10:08Z",
+          "changeset": "0"
+        },
+        "tags": {
+          "ref": "38",
+          "name": "沖ノ洲徳島本町線",
+          "lanes": "2",
+          "oneway": "yes",
+          "highway": "primary"
+        }
       },
       "geometry": {
         "type": "LineString",
@@ -2820,16 +2928,20 @@
       "type": "Feature",
       "id": "way/24432888",
       "properties": {
-        "@id": "24432888",
-        "@type": "way",
-        "@version": "20",
-        "@timestamp": "2017-06-09T12:46:02Z",
-        "@changeset": "0",
-        "highway": "primary",
-        "lanes": "4",
-        "maxspeed": "40",
-        "ref": "29",
-        "source": "GPS Data &#38; Knowledge"
+        "id": "24432888",
+        "type": "way",
+        "meta": {
+          "version": "20",
+          "timestamp": "2017-06-09T12:46:02Z",
+          "changeset": "0"
+        },
+        "tags": {
+          "highway": "primary",
+          "lanes": "4",
+          "maxspeed": "40",
+          "ref": "29",
+          "source": "GPS Data &#38; Knowledge"
+        }
       },
       "geometry": {
         "type": "LineString",
@@ -2981,16 +3093,20 @@
       "type": "Feature",
       "id": "way/24432931",
       "properties": {
-        "@id": "24432931",
-        "@type": "way",
-        "@version": "4",
-        "@timestamp": "2010-11-09T01:56:48Z",
-        "@changeset": "0",
-        "lanes": "2",
-        "layer": "1",
-        "bridge": "yes",
-        "oneway": "yes",
-        "highway": "primary"
+        "id": "24432931",
+        "type": "way",
+        "meta": {
+          "version": "4",
+          "timestamp": "2010-11-09T01:56:48Z",
+          "changeset": "0"
+        },
+        "tags": {
+          "lanes": "2",
+          "layer": "1",
+          "bridge": "yes",
+          "oneway": "yes",
+          "highway": "primary"
+        }
       },
       "geometry": {
         "type": "LineString",
@@ -3010,16 +3126,20 @@
       "type": "Feature",
       "id": "way/24432932",
       "properties": {
-        "@id": "24432932",
-        "@type": "way",
-        "@version": "13",
-        "@timestamp": "2015-05-28T11:10:08Z",
-        "@changeset": "0",
-        "ref": "38",
-        "name": "沖ノ洲徳島本町線",
-        "lanes": "2",
-        "oneway": "yes",
-        "highway": "primary"
+        "id": "24432932",
+        "type": "way",
+        "meta": {
+          "version": "13",
+          "timestamp": "2015-05-28T11:10:08Z",
+          "changeset": "0"
+        },
+        "tags": {
+          "ref": "38",
+          "name": "沖ノ洲徳島本町線",
+          "lanes": "2",
+          "oneway": "yes",
+          "highway": "primary"
+        }
       },
       "geometry": {
         "type": "LineString",
@@ -3091,15 +3211,19 @@
       "type": "Feature",
       "id": "way/24432934",
       "properties": {
-        "@id": "24432934",
-        "@type": "way",
-        "@version": "9",
-        "@timestamp": "2015-05-28T11:10:09Z",
-        "@changeset": "0",
-        "name": "沖ノ洲徳島本町線",
-        "lanes": "2",
-        "oneway": "yes",
-        "highway": "primary"
+        "id": "24432934",
+        "type": "way",
+        "meta": {
+          "version": "9",
+          "timestamp": "2015-05-28T11:10:09Z",
+          "changeset": "0"
+        },
+        "tags": {
+          "name": "沖ノ洲徳島本町線",
+          "lanes": "2",
+          "oneway": "yes",
+          "highway": "primary"
+        }
       },
       "geometry": {
         "type": "LineString",
@@ -3167,16 +3291,20 @@
       "type": "Feature",
       "id": "way/24432935",
       "properties": {
-        "@id": "24432935",
-        "@type": "way",
-        "@version": "3",
-        "@timestamp": "2010-11-09T01:57:32Z",
-        "@changeset": "0",
-        "lanes": "2",
-        "layer": "1",
-        "bridge": "yes",
-        "oneway": "yes",
-        "highway": "primary"
+        "id": "24432935",
+        "type": "way",
+        "meta": {
+          "version": "3",
+          "timestamp": "2010-11-09T01:57:32Z",
+          "changeset": "0"
+        },
+        "tags": {
+          "lanes": "2",
+          "layer": "1",
+          "bridge": "yes",
+          "oneway": "yes",
+          "highway": "primary"
+        }
       },
       "geometry": {
         "type": "LineString",
@@ -3196,13 +3324,17 @@
       "type": "Feature",
       "id": "way/24566122",
       "properties": {
-        "@id": "24566122",
-        "@type": "way",
-        "@version": "6",
-        "@timestamp": "2014-12-18T07:59:57Z",
-        "@changeset": "0",
-        "lanes": "4",
-        "highway": "primary"
+        "id": "24566122",
+        "type": "way",
+        "meta": {
+          "version": "6",
+          "timestamp": "2014-12-18T07:59:57Z",
+          "changeset": "0"
+        },
+        "tags": {
+          "lanes": "4",
+          "highway": "primary"
+        }
       },
       "geometry": {
         "type": "LineString",
@@ -3246,17 +3378,20 @@
       "type": "Feature",
       "id": "relation/4050234",
       "properties": {
-        "@id": "4050234",
-        "@type": "relation",
-        "name": "松前町",
-        "type": "boundary",
-        "source": "KSJ2/N03",
-        "name:en": "Masaki",
-        "name:ja": "松前町",
-        "boundary": "administrative",
-        "name:ja_rm": "Masaki-Cho",
-        "admin_level": "7",
-        "name:ja_kana": "まさきちょう"
+        "id": "4050234",
+        "type": "relation",
+        "meta": {},
+        "tags": {
+          "name": "松前町",
+          "type": "boundary",
+          "source": "KSJ2/N03",
+          "name:en": "Masaki",
+          "name:ja": "松前町",
+          "boundary": "administrative",
+          "name:ja_rm": "Masaki-Cho",
+          "admin_level": "7",
+          "name:ja_kana": "まさきちょう"
+        }
       },
       "geometry": {
         "type": "GeometryCollection",
@@ -5262,13 +5397,16 @@
       "type": "Feature",
       "id": "relation/12578",
       "properties": {
-        "@id": "12578",
-        "@type": "relation",
-        "ref": "38",
-        "name": "徳島県道38号沖ノ洲徳島本町線 (Tokushima Prefectural Road 38)",
-        "type": "route",
-        "route": "road",
-        "operator": "徳島県 (Tokushima Prefecture)"
+        "id": "12578",
+        "type": "relation",
+        "meta": {},
+        "tags": {
+          "ref": "38",
+          "name": "徳島県道38号沖ノ洲徳島本町線 (Tokushima Prefectural Road 38)",
+          "type": "route",
+          "route": "road",
+          "operator": "徳島県 (Tokushima Prefecture)"
+        }
       },
       "geometry": {
         "type": "MultiLineString",

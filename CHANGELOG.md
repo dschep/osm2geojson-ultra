@@ -1,5 +1,6 @@
 Changelog:
 -----
+* 2025-12-16: v5 - new return structure, no default export
 * 2025-07: improved polygon detection
 * 2025-07: replaced all opitons with `elemntID`
 * 2025-07: Forked to `osm2geojson-ultra`, adding `txml` dependency, adding support for derived

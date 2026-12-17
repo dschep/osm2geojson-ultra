@@ -5,8 +5,10 @@
       "type": "Feature",
       "id": "way/1",
       "properties": {
-        "@id": "1",
-        "@type": "way"
+        "id": "1",
+        "type": "way",
+        "meta": {},
+        "tags": {}
       },
       "geometry": {
         "type": "LineString",

@@ -5,16 +5,20 @@
       "type": "Feature",
       "id": "way/107738182",
       "properties": {
-        "@id": 107738182,
-        "@type": "way",
-        "@bounds": {
-          "minlat": 52.6456131,
-          "minlon": 4.801851,
-          "maxlat": 52.6464251,
-          "maxlon": 4.8032686
+        "id": 107738182,
+        "type": "way",
+        "meta": {
+          "bounds": {
+            "minlat": 52.6456131,
+            "minlon": 4.801851,
+            "maxlat": 52.6464251,
+            "maxlon": 4.8032686
+          }
         },
-        "landuse": "orchard",
-        "source": "3dShapes"
+        "tags": {
+          "landuse": "orchard",
+          "source": "3dShapes"
+        }
       },
       "geometry": {
         "type": "Polygon",
@@ -62,11 +66,14 @@
         52.6465534
       ],
       "properties": {
-        "@id": 1532632,
-        "@type": "relation",
-        "landuse": "forest",
-        "source": "3dShapes",
-        "type": "multipolygon"
+        "id": 1532632,
+        "type": "relation",
+        "meta": {},
+        "tags": {
+          "landuse": "forest",
+          "source": "3dShapes",
+          "type": "multipolygon"
+        }
       },
       "geometry": {
         "type": "Polygon",

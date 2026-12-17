@@ -60,7 +60,11 @@ export class Relation extends OsmObject {
 
       case "way":
         if (member.geometry) {
-          const way = new Way(member.ref, undefined as unknown as RefElements, undefined);
+          const way = new Way(
+            member.ref,
+            undefined as unknown as RefElements,
+            undefined,
+          );
           way.setLatLngArray(member.geometry);
           way.refCount++;
           this.ways.push(way);

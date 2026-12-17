@@ -17,7 +17,11 @@ export class Way extends OsmObject {
   private tainted: boolean = false;
   private polygonTags: polygonTags = defaultPolygonTags;
 
-  constructor(id: string, refElems: RefElements, polygonTagOverrides: polygonTags | undefined) {
+  constructor(
+    id: string,
+    refElems: RefElements,
+    polygonTagOverrides: polygonTags | undefined,
+  ) {
     super("way", id, refElems);
     this.latLngArray = [];
     this.center = null;

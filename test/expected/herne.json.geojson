@@ -8,23 +8,26 @@
     51.5733207
   ],
   "properties": {
-    "@id": 62396,
-    "@type": "relation",
-    "TMC:cid_58:tabcd_1:Class": "Area",
-    "TMC:cid_58:tabcd_1:LCLversion": "8.00",
-    "TMC:cid_58:tabcd_1:LocationCode": "463",
-    "admin_level": "6",
-    "boundary": "administrative",
-    "de:amtlicher_gemeindeschluessel": "05916000",
-    "de:place": "city",
-    "de:regionalschluessel": "059160000000",
-    "name": "Herne",
-    "name:ar": "هيرنه",
-    "name:prefix": "Stadt",
-    "source": "http://wiki.openstreetmap.org/wiki/Import/Catalogue/Kreisgrenzen_Deutschland_2005",
-    "type": "boundary",
-    "wikidata": "Q2904",
-    "wikipedia": "de:Herne"
+    "id": 62396,
+    "type": "relation",
+    "meta": {},
+    "tags": {
+      "TMC:cid_58:tabcd_1:Class": "Area",
+      "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+      "TMC:cid_58:tabcd_1:LocationCode": "463",
+      "admin_level": "6",
+      "boundary": "administrative",
+      "de:amtlicher_gemeindeschluessel": "05916000",
+      "de:place": "city",
+      "de:regionalschluessel": "059160000000",
+      "name": "Herne",
+      "name:ar": "هيرنه",
+      "name:prefix": "Stadt",
+      "source": "http://wiki.openstreetmap.org/wiki/Import/Catalogue/Kreisgrenzen_Deutschland_2005",
+      "type": "boundary",
+      "wikidata": "Q2904",
+      "wikipedia": "de:Herne"
+    }
   },
   "geometry": {
     "type": "GeometryCollection",

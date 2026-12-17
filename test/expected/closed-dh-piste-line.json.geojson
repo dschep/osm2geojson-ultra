@@ -5,9 +5,12 @@
       "type": "Feature",
       "id": "way/1",
       "properties": {
-        "@id": 1,
-        "@type": "way",
-        "piste:type": "downhill"
+        "id": 1,
+        "type": "way",
+        "meta": {},
+        "tags": {
+          "piste:type": "downhill"
+        }
       },
       "geometry": {
         "type": "LineString",

@@ -5,9 +5,12 @@
       "type": "Feature",
       "id": "point/123",
       "properties": {
-        "@id": 123,
-        "@type": "point",
-        "name": "rough center of CONUS"
+        "id": 123,
+        "type": "point",
+        "meta": {},
+        "tags": {
+          "name": "rough center of CONUS"
+        }
       },
       "geometry": {
         "type": "Point",

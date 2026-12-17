@@ -2,10 +2,13 @@
   "type": "Feature",
   "id": "relation/5",
   "properties": {
-    "@id": 5,
-    "@type": "relation",
-    "name": "Closed route relation",
-    "type": "route"
+    "id": 5,
+    "type": "relation",
+    "meta": {},
+    "tags": {
+      "name": "Closed route relation",
+      "type": "route"
+    }
   },
   "geometry": {
     "type": "MultiLineString",

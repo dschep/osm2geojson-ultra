@@ -5,15 +5,18 @@
       "type": "Feature",
       "id": "way/287532402",
       "properties": {
-        "@id": 287532402,
-        "@type": "way",
-        "bicycle": "yes",
-        "foot": "yes",
-        "highway": "path",
-        "mtb:scale": "3",
-        "mtb:scale:imba": "2",
-        "name": "Forest Hill",
-        "surface": "dirt"
+        "id": 287532402,
+        "type": "way",
+        "meta": {},
+        "tags": {
+          "bicycle": "yes",
+          "foot": "yes",
+          "highway": "path",
+          "mtb:scale": "3",
+          "mtb:scale:imba": "2",
+          "name": "Forest Hill",
+          "surface": "dirt"
+        }
       },
       "geometry": {
         "type": "Polygon",

@@ -5,10 +5,13 @@
       "type": "Feature",
       "id": "way/1",
       "properties": {
-        "@id": 1,
-        "@type": "way",
-        "highway": "footway",
-        "indoor": "yes"
+        "id": 1,
+        "type": "way",
+        "meta": {},
+        "tags": {
+          "highway": "footway",
+          "indoor": "yes"
+        }
       },
       "geometry": {
         "type": "LineString",

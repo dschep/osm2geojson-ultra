@@ -53,7 +53,11 @@ export default function analyzeFeaturesFromJson(
         node.setLatLng(elem);
         break;
       case "way":
-        const way = new Way(elem.id as string, refElements, polygonTagOverrides);
+        const way = new Way(
+          elem.id as string,
+          refElements,
+          polygonTagOverrides,
+        );
         if (elem.tags) {
           way.addTags(elem.tags);
         }

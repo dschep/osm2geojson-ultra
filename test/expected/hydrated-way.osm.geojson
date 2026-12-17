@@ -5,9 +5,12 @@
       "type": "Feature",
       "id": "way/37173117",
       "properties": {
-        "@id": "37173117",
-        "@type": "way",
-        "highway": "residential"
+        "id": "37173117",
+        "type": "way",
+        "meta": {},
+        "tags": {
+          "highway": "residential"
+        }
       },
       "geometry": {
         "type": "LineString",

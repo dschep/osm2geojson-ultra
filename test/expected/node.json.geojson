@@ -5,8 +5,10 @@
       "type": "Feature",
       "id": "node/1",
       "properties": {
-        "@id": 1,
-        "@type": "node"
+        "id": 1,
+        "type": "node",
+        "meta": {},
+        "tags": {}
       },
       "geometry": {
         "type": "Point",
